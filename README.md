@@ -1,10 +1,12 @@
 # Jericho Ayunar — Full-Stack Software Engineer
 
-**BSIT 4th Year, Bukidnon State University · TESDA National Certificate II (NC II)**  
-Malaybalay City, Bukidnon, Philippines · Open to BSIT OJT / Internship & Junior Full-Stack Roles
+**BSIT 4th Year, Bukidnon State University · TESDA National Certificate II (NC II)**
+Malaybalay City, Bukidnon, Philippines · Ready for **490-hour BSIT OJT / Internship** & Junior Full-Stack Roles
 
-### Verified Portfolio & Artifacts
-- **Live Portfolio:** https://jericho-portfolio.jerichoayunar.workers.dev
+### Direct Contact & Verified Portfolio
+- **Email:** [jericho.ayunar@gmail.com](mailto:jericho.ayunar@gmail.com)
+- **LinkedIn:** https://www.linkedin.com/in/jericho-ayunar/
+- **Live Portfolio:** https://jericho-portfolio.jerichoayunar.workers.dev/
 - **Flagship Architecture Case Study:** https://jericho-portfolio.jerichoayunar.workers.dev/work/smart-wedding-crm
 - **Engineering Notes:** https://jericho-portfolio.jerichoayunar.workers.dev/notes
 - **Interactive Web Resume:** https://jericho-portfolio.jerichoayunar.workers.dev/resume
